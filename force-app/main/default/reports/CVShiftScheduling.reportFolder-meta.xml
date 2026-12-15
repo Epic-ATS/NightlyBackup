@@ -27,6 +27,11 @@
     </folderShares>
     <folderShares>
         <accessLevel>View</accessLevel>
+        <sharedTo>kcox@perfusion.com.prod</sharedTo>
+        <sharedToType>User</sharedToType>
+    </folderShares>
+    <folderShares>
+        <accessLevel>View</accessLevel>
         <sharedTo>liezel.cabalbal@altamarhealth.com.prod</sharedTo>
         <sharedToType>User</sharedToType>
     </folderShares>
